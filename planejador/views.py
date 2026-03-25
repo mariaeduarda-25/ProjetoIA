@@ -7,9 +7,11 @@ from datetime import datetime
 import markdown
 from dotenv import load_dotenv
 
+
 # Carrega o arquivo .env
 load_dotenv()
 
+print(f"DEBUG: A chave carregada é: {os.getenv('GROQ_API_KEY')}")
 def criar_agente_estudos():
     return Agent(
         model=Groq(id="llama-3.3-70b-versatile"),
